@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.ipa
+*.app/
+*.dmg
+*.key
+*.p12
+*.entitlements
+.env
